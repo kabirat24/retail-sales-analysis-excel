@@ -76,6 +76,8 @@ of ₦65.36 million
    - Consumer ranked between the two segments in both sales and profit
 
 Business recommendations 
+
+
 Based on the findings from the analysis, the following recommendations are proposed:
 1. Regional Performance
    - Maintain the strategies contributing to the South region’s strong sales and profit 
@@ -95,7 +97,7 @@ strategies
    - Maintain engagement with the home office segment, which recorded the highest sales 
 and profit
    - Explore opportunities to improve sales and profitability with the corporate segment
- 10. PROJECT LIMITATIONS
+PROJECT LIMITATIONS
 The project had the following limitations:
    - Simulated dataset: The analysis was conducted using a fictional retail dataset rather than actual 
 business records. Therefore, the findings do not represent the performance of a real retail 
