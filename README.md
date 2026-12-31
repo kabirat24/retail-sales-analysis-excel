@@ -97,7 +97,11 @@ strategies
    - Maintain engagement with the home office segment, which recorded the highest sales 
 and profit
    - Explore opportunities to improve sales and profitability with the corporate segment
+
+
 PROJECT LIMITATIONS
+
+
 The project had the following limitations:
    - Simulated dataset: The analysis was conducted using a fictional retail dataset rather than actual 
 business records. Therefore, the findings do not represent the performance of a real retail 
